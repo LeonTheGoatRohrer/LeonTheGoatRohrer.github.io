@@ -1,0 +1,618 @@
+{
+  "id": "demo_mvp_ladestrasse",
+  "created_at": "2026-06-07T22:47:27",
+  "updated_at": "2026-06-07T23:12:12",
+  "project": {
+    "name": "Demo MVP Ladestrasse",
+    "object_address": "Ladestrasse 34, Woergl",
+    "client": "NEUE HEIMAT TIROL",
+    "inspection_date": "2025-01-22",
+    "expert": "DI Dr. techn. Christoph Niederegger",
+    "case_worker": "MVP-Test",
+    "object_type": "Tiefgarage"
+  },
+  "selected_files": {
+    "lab_file": "00_original/CHLORID LADESTRASSE.xlsx",
+    "template_file": "00_original/GUTACHTEN.docx"
+  },
+  "file_inventory": [
+    {
+      "path": "00_original/CHLORID LADESTRASSE.xlsx",
+      "name": "CHLORID LADESTRASSE.xlsx",
+      "extension": ".xlsx",
+      "size": 11087,
+      "category": "Laborwerte",
+      "modified": "2026-06-07T20:25:03"
+    },
+    {
+      "path": "00_original/GUTACHTEN.docx",
+      "name": "GUTACHTEN.docx",
+      "extension": ".docx",
+      "size": 24851622,
+      "category": "Gutachtenvorlage",
+      "modified": "2026-06-07T20:24:52"
+    }
+  ],
+  "lab_values": [
+    {
+      "probe": "P01",
+      "sample_label": "P1 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!C6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P02",
+      "sample_label": "P2 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!D6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P03",
+      "sample_label": "P3 - WE LS",
+      "chloride_display": "5,06",
+      "chloride_numeric": 5.06,
+      "unit": "Masse%",
+      "source": "vorab!E6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P04",
+      "sample_label": "P4 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!F6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P05",
+      "sample_label": "P5 - WE LS",
+      "chloride_display": "4,85",
+      "chloride_numeric": 4.85,
+      "unit": "Masse%",
+      "source": "vorab!G6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P06",
+      "sample_label": "P6 - WE LS",
+      "chloride_display": "4,12",
+      "chloride_numeric": 4.12,
+      "unit": "Masse%",
+      "source": "vorab!H6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P07",
+      "sample_label": "P7 - WE LS",
+      "chloride_display": "5,98",
+      "chloride_numeric": 5.98,
+      "unit": "Masse%",
+      "source": "vorab!I6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P08",
+      "sample_label": "P8 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!J6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P09",
+      "sample_label": "P9 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!K6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P10",
+      "sample_label": "P10 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!L6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P11",
+      "sample_label": "P11 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!M6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P12",
+      "sample_label": "P12 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!N6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P13",
+      "sample_label": "P13 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!O6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P14",
+      "sample_label": "P14 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!P6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P15",
+      "sample_label": "P15 - WE LS",
+      "chloride_display": "5,43",
+      "chloride_numeric": 5.43,
+      "unit": "Masse%",
+      "source": "vorab!Q6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P16",
+      "sample_label": "P16 - WE LS",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "source": "vorab!R6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P17",
+      "sample_label": "P17 - WE LS",
+      "chloride_display": "1,85",
+      "chloride_numeric": 1.85,
+      "unit": "Masse%",
+      "source": "vorab!S6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P18",
+      "sample_label": "P18 - WE LS",
+      "chloride_display": "2,08",
+      "chloride_numeric": 2.08,
+      "unit": "Masse%",
+      "source": "vorab!T6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P19",
+      "sample_label": "P19 - WE LS",
+      "chloride_display": "0,26",
+      "chloride_numeric": 0.26,
+      "unit": "Masse%",
+      "source": "vorab!U6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P20",
+      "sample_label": "P20 - WE LS",
+      "chloride_display": "0,2",
+      "chloride_numeric": 0.2,
+      "unit": "Masse%",
+      "source": "vorab!V6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P21",
+      "sample_label": "P21 - WE LS",
+      "chloride_display": "0,19",
+      "chloride_numeric": 0.19,
+      "unit": "Masse%",
+      "source": "vorab!W6",
+      "confidence": "sicher"
+    },
+    {
+      "probe": "P22",
+      "sample_label": "P22 - WE LS",
+      "chloride_display": "0,08",
+      "chloride_numeric": 0.08,
+      "unit": "Masse%",
+      "source": "vorab!X6",
+      "confidence": "sicher"
+    }
+  ],
+  "field_measurements": [
+    {
+      "probe": "P01",
+      "position": "Saeule P118",
+      "drill_depth_mm": "20",
+      "height_cm": "10",
+      "carbonation": "an Bewehrung",
+      "remark": "Demo-Wert",
+      "status": "ok"
+    },
+    {
+      "probe": "P02",
+      "position": "Saeule P118",
+      "drill_depth_mm": "40",
+      "height_cm": "10",
+      "carbonation": "an Bewehrung",
+      "remark": "Demo-Wert",
+      "status": "ok"
+    },
+    {
+      "probe": "P03",
+      "position": "Saeule P120/121",
+      "drill_depth_mm": "20",
+      "height_cm": "12",
+      "carbonation": "25 mm",
+      "remark": "Demo-Wert",
+      "status": "ok"
+    }
+  ],
+  "master_samples": [
+    {
+      "probe": "P01",
+      "position": "Saeule P118",
+      "drill_depth_mm": "20",
+      "height_cm": "10",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "an Bewehrung",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "ok"
+    },
+    {
+      "probe": "P02",
+      "position": "Saeule P118",
+      "drill_depth_mm": "40",
+      "height_cm": "10",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "an Bewehrung",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "ok"
+    },
+    {
+      "probe": "P03",
+      "position": "Saeule P120/121",
+      "drill_depth_mm": "20",
+      "height_cm": "12",
+      "chloride_display": "5,06",
+      "chloride_numeric": 5.06,
+      "unit": "Masse%",
+      "carbonation": "25 mm",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "ok"
+    },
+    {
+      "probe": "P04",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P05",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "4,85",
+      "chloride_numeric": 4.85,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P06",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "4,12",
+      "chloride_numeric": 4.12,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P07",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "5,98",
+      "chloride_numeric": 5.98,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P08",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P09",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P10",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P11",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P12",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P13",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P14",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P15",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "5,43",
+      "chloride_numeric": 5.43,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P16",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "> 6,00",
+      "chloride_numeric": 6.0,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P17",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "1,85",
+      "chloride_numeric": 1.85,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P18",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "2,08",
+      "chloride_numeric": 2.08,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "stark kritisch",
+      "color": "rot",
+      "rating_reason": "Chloridwert ueber 1,0 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P19",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "0,26",
+      "chloride_numeric": 0.26,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "Pruefung erforderlich",
+      "color": "pruefen",
+      "rating_reason": "0,2 bis 1,0 %, Karbonatisierung fachlich pruefen.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P20",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "0,2",
+      "chloride_numeric": 0.2,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "Pruefung erforderlich",
+      "color": "pruefen",
+      "rating_reason": "0,2 bis 1,0 %, Karbonatisierung fachlich pruefen.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P21",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "0,19",
+      "chloride_numeric": 0.19,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "normal",
+      "color": "normal",
+      "rating_reason": "Chloridwert unter 0,2 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    },
+    {
+      "probe": "P22",
+      "position": "",
+      "drill_depth_mm": "",
+      "height_cm": "",
+      "chloride_display": "0,08",
+      "chloride_numeric": 0.08,
+      "unit": "Masse%",
+      "carbonation": "",
+      "rating": "normal",
+      "color": "normal",
+      "rating_reason": "Chloridwert unter 0,2 %.",
+      "status": "Position fehlt; Bohrtiefe fehlt; Hoehe fehlt; Karbonatisierung offen"
+    }
+  ],
+  "outputs": {
+    "clean_lab_values": "02_processed/clean_lab_values.xlsx",
+    "field_measurements": "02_processed/field_measurements.xlsx",
+    "master_samples": "04_tables/Master_Probenliste.xlsx",
+    "report_docx": "05_report/Gutachten_Entwurf.docx",
+    "review_report": "06_review/review_report.md"
+  },
+  "status": "Laborwerte bereinigt",
+  "log": [
+    {
+      "time": "2026-06-07T22:47:27",
+      "message": "Projektordner angelegt."
+    },
+    {
+      "time": "2026-06-07T22:47:27",
+      "message": "Laborwerte bereinigt: 22 Proben erkannt."
+    },
+    {
+      "time": "2026-06-07T22:47:27",
+      "message": "Vor-Ort-Werte gespeichert: 3 Zeilen."
+    },
+    {
+      "time": "2026-06-07T22:47:27",
+      "message": "Master-Probenliste erzeugt: 22 Proben."
+    },
+    {
+      "time": "2026-06-07T22:47:31",
+      "message": "Gutachtenentwurf und Review-Bericht erzeugt."
+    },
+    {
+      "time": "2026-06-07T23:12:09",
+      "message": "Laborwerte bereinigt: 22 Proben erkannt."
+    },
+    {
+      "time": "2026-06-07T23:12:12",
+      "message": "Laborwerte bereinigt: 22 Proben erkannt."
+    }
+  ],
+  "lab_warnings": [],
+  "field_text": "Probe\tPosition\tBohrtiefe [mm]\tHoehe [cm]\tKarbonatisierung\tBemerkung\nP01\tSaeule P118\t20\t10\tan Bewehrung\tDemo-Wert\nP02\tSaeule P118\t40\t10\tan Bewehrung\tDemo-Wert\nP03\tSaeule P120/121\t20\t12\t25 mm\tDemo-Wert",
+  "report_generation": {
+    "inserted_table_at_placeholder": false
+  }
+}
