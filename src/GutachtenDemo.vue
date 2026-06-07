@@ -11,6 +11,7 @@
       <nav class="topnav" aria-label="Hauptnavigation">
         <a href="#prozess">Prozess</a>
         <a href="#daten">Daten</a>
+        <a href="#output">Output</a>
         <a href="#review">Review</a>
       </nav>
     </header>
@@ -196,6 +197,49 @@
         </div>
       </section>
 
+      <section id="output" class="output-section">
+        <div class="output-copy">
+          <span class="eyebrow">Finaler Output</span>
+          <h2>Fertiger Word-Entwurf</h2>
+          <p>
+            Das Ziel des Workflows ist ein pruefbarer DOCX-Entwurf. Dieser Demo-Output
+            wurde aus den bereinigten Laborwerten, den Vor-Ort-Werten und der
+            Master-Probenliste vorbereitet.
+          </p>
+          <a class="download-button" :href="reportDownload.href" download>
+            <span aria-hidden="true">DOCX</span>
+            Word-Entwurf herunterladen
+          </a>
+          <small>
+            Statischer Demo-Download. Fachliche Schlussfolgerungen und finale Freigabe
+            bleiben beim Sachverstaendigen.
+          </small>
+        </div>
+        <article class="output-card">
+          <div class="card-header">
+            <div>
+              <span class="eyebrow">Exportpaket</span>
+              <h2>{{ reportDownload.fileName }}</h2>
+            </div>
+            <span class="status-chip warning">SV-Freigabe offen</span>
+          </div>
+          <dl class="output-details">
+            <div>
+              <dt>Quelle</dt>
+              <dd>{{ state.outputs.report_docx }}</dd>
+            </div>
+            <div>
+              <dt>Enthaelt</dt>
+              <dd>Projektstammdaten, Probenuebersicht, Bewertungsvorschlaege und Review-Hinweise</dd>
+            </div>
+            <div>
+              <dt>Grenze</dt>
+              <dd>Kein Ersatz fuer die finale technische Beurteilung durch den SV</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
       <section id="review" class="review-grid">
         <figure class="side-photo">
           <img src="/demo/tiefgarage-detail.jpg" alt="Bauteildetail aus der Besichtigung">
@@ -229,6 +273,10 @@ import "./gutachten.css";
 const project = state.project;
 const activeStep = ref(0);
 const selectedProbe = ref("P01");
+const reportDownload = {
+  href: "/demo/Gutachten_Entwurf.docx",
+  fileName: "Gutachten_Entwurf.docx",
+};
 
 onMounted(() => {
   document.title = "Gutachten-System Demo | Leon Rohrer";
