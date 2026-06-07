@@ -1,11 +1,11 @@
 {
-  "name": "gutachten-system-demo",
+  "name": "portfolioseite",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/create-routes.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
