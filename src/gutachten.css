@@ -127,8 +127,8 @@ html:has(.gd) {
   gap: 20px;
   min-height: 68px;
   padding: 0 clamp(18px, 4vw, 40px);
-  background: rgba(239, 241, 245, 0.78);
-  border-bottom: 1px solid rgba(188, 192, 204, 0.6);
+  background: rgba(20, 19, 30, 0.82);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(16px) saturate(1.4);
 }
 
@@ -154,13 +154,14 @@ html:has(.gd) {
 
 .gd-brand-text strong {
   display: block;
+  color: #f4f2fb;
   font-size: 15px;
   font-weight: 800;
 }
 
 .gd-brand-text small {
   display: block;
-  color: var(--ctp-subtext);
+  color: rgba(233, 231, 243, 0.6);
   font-size: 12px;
 }
 
@@ -173,15 +174,15 @@ html:has(.gd) {
 .gd-nav a {
   padding: 8px 13px;
   border-radius: 999px;
-  color: var(--ctp-subtext);
+  color: rgba(233, 231, 243, 0.72);
   font-weight: 700;
   font-size: 14px;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
 .gd-nav a:hover {
-  background: rgba(136, 57, 239, 0.1);
-  color: var(--ctp-mauve-deep);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
 }
 
 .gd-bar-badge {
@@ -190,9 +191,9 @@ html:has(.gd) {
   gap: 7px;
   padding: 7px 13px;
   border-radius: 999px;
-  border: 1px solid var(--ctp-border-soft);
-  background: var(--ctp-surface);
-  color: var(--ctp-subtext);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(233, 231, 243, 0.85);
   font-size: 12.5px;
   font-weight: 700;
   white-space: nowrap;
