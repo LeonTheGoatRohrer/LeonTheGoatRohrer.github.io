@@ -1,9 +1,24 @@
-.view-pilot { max-width: 980px !important; }
-.pilot-head .head { margin-bottom: 14px; }
-.pilot-head .head h1 { font-size: 30px; }
-.pilot-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
-.pilot-clause { border-top: 1px solid var(--line); padding: 8px 0; }
-.pilot-clause span { color: var(--muted); font-size: 12px; }
-.pilot-sign { margin: 8px 0 12px; justify-content: flex-start; }
+.view-pilot { max-width: 1040px !important; }
+.view-pilot .head { margin-bottom: 14px; }
+.view-pilot .head h1 { font-size: 30px; }
+.view-pilot .head p { font-size: 16px; }
+.pilot-steps { list-style: none; display: flex; gap: 28px; margin-bottom: 14px; }
+.pilot-steps li { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+.pilot-steps b { width: 24px; height: 24px; border-radius: 50%; border: 1px solid #666; display: grid; place-items: center; font-size: 12px; }
+.pilot-steps .pilot-now { color: var(--text); font-weight: 700; }
+.pilot-steps .pilot-now b { background: var(--purple); border-color: var(--purple); }
+.pilot-steps .pilot-done { color: var(--green); }
+.pilot-steps .pilot-done b { background: var(--green); border-color: var(--green); color: #000; }
+.pilot-deal { display: grid; grid-template-columns: 1fr 44px 1fr; align-items: stretch; }
+.pilot-swap { align-self: center; text-align: center; font-size: 28px; color: var(--purple); }
+.pilot-side .win-body { padding: 14px 18px; }
+.pilot-side h2 { font-size: 28px; margin: 0; }
+.pilot-side ul { list-style: none; margin-top: 8px; }
+.pilot-side li { padding: 3px 0 3px 22px; position: relative; font-size: 14px; }
+.pilot-side li::before { content: "✓"; position: absolute; left: 0; color: var(--green); }
+.pilot-who { color: var(--purple); font-weight: 700; }
+.pilot-why { margin: 14px 0; color: var(--soft); }
+.pilot-sign { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.pilot-sign h3 { margin: 0 6px 0 0; }
 .pilot-sign #pilot-confirm { margin-left: auto; }
 .pilot-sign .btn.ok:disabled { opacity: 1; cursor: default; }

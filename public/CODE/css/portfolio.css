@@ -1,20 +1,23 @@
-.portfolio-cert { background: var(--win); border: 1px solid #555; }
-.portfolio-brand { display: flex; align-items: center; gap: 12px; padding: 10px 22px; border-bottom: 1px solid #555; }
-.portfolio-badge { background: var(--green); color: #000; font-weight: 700; padding: 3px 9px; }
-.portfolio-body { padding: 24px 30px 30px; }
-.portfolio-title { font-family: var(--sans); font-size: 38px; font-weight: 700; line-height: 1.15; margin: 8px 0; }
-.portfolio-for { color: var(--soft); }
-.portfolio-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.portfolio-facts span { display: block; }
+.view-portfolio .head { margin-bottom: 14px; }
+.view-portfolio .head h1 { font-size: 30px; }
+.portfolio-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.portfolio-cert svg { display: block; width: 100%; height: auto; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+.portfolio-cert text, .portfolio-sheet text { font-family: "Segoe UI", Arial, sans-serif; }
+.portfolio-cert .portfolio-serif, .portfolio-sheet .portfolio-serif { font-family: Georgia, "Times New Roman", serif; }
+.portfolio-cert .portfolio-script, .portfolio-sheet .portfolio-script { font-family: "Segoe Script", "Brush Script MT", cursive; }
 .portfolio-skills { display: flex; flex-wrap: wrap; gap: 6px; }
-.portfolio-stats { display: flex; gap: 30px; margin-bottom: 10px; }
-.portfolio-stats b { display: block; font-size: 26px; }
-.portfolio-actions { justify-content: flex-start; margin-top: 18px; }
+.portfolio-stats { display: flex; gap: 22px; margin-bottom: 10px; }
+.portfolio-stats b { display: block; font-size: 24px; }
+.portfolio-actions { justify-content: flex-start; margin-top: 14px; }
+.portfolio-sheet { display: none; }
 
+/* Printing gives exactly the certificate on one A4 landscape page. */
+@page { size: A4 landscape; margin: 0; }
 @media print {
-  .view-portfolio, .view-portfolio * { color: #000 !important; background: #fff !important; border-color: #999 !important; }
-  body:has(.view-portfolio) { background: #fff; }
+  body:has(.view-portfolio) { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body:has(.view-portfolio) .top, body:has(.view-portfolio) footer { display: none; }
-  .view-portfolio .btn, .view-portfolio .win-bar { display: none; }
-  .view-portfolio .grid2 { grid-template-columns: 1fr; }
+  #app.view-portfolio { max-width: none; min-height: 0; margin: 0; padding: 0; }
+  .view-portfolio > :not(.portfolio-sheet) { display: none; }
+  .portfolio-sheet { display: block; width: 297mm; height: 209.5mm; overflow: hidden; }
+  .portfolio-sheet svg { display: block; width: 297mm; height: 209.5mm; }
 }
