@@ -25,10 +25,12 @@
   });
 
   const others = [
+    { id: 'fawn', title: 'Fawn rescue app: map for mowing requests', type: 'Prototype', company: 'Fawn rescue association', size: 'Non-profit', weeks: 4, pay: 600, hours: 30, scope: 'Farmers mark their meadow on a map and pick the mowing date, so drone pilots can search it for fawns before it is mowed.', team: false, note: 'Inspired by a real app' },
+    { id: 'aura', title: 'AuraTrack: head and neck pain map', type: 'Prototype', company: 'AuraTrack', size: 'Startup', weeks: 6, pay: 900, hours: 45, scope: 'For people with chronic headaches: tap where and how it hurts, get a drug-free helper, rate it after 30 minutes.', team: false },
     { id: 'supply', title: 'Supply chain cost analysis', type: 'Analysis', company: 'Bakery supplier', size: 'SME', weeks: 6, pay: 990, hours: 45, scope: 'Find the three biggest cost drivers in our deliveries.', team: true },
     { id: 'market', title: 'New market concept', type: 'Concept', company: 'Bike repair startup', size: 'Startup', weeks: 4, pay: 540, hours: 30, scope: 'Should we offer repairs for company fleets? A short concept.', team: false },
     { id: 'app', title: 'App prototype', type: 'Prototype', company: 'Logistics firm', size: 'Large', weeks: 8, pay: 1600, hours: 80, scope: 'Clickable prototype for drivers to report damaged goods.', team: true },
-    { id: 'competitor', title: 'Competitor analysis', type: 'Analysis', company: 'Language school startup', size: 'Startup', weeks: 3, pay: 340, hours: 20, scope: 'Compare five competitors: prices, offers, reviews.', team: false },
+    { id: 'competitor', title: 'Competitor analysis', type: 'Analysis', company: 'Language school startup', size: 'Startup', weeks: 3, pay: 340, hours: 20, scope: 'Compare five competitors: prices, offers, reviews.', team: true },
   ];
 
   let saved = null;

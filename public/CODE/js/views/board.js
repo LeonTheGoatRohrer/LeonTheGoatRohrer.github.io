@@ -11,7 +11,7 @@
 
     const card = c => `<div class="card board-card${c.id === 'cafe' ? ' board-cafe' : ''}">
       <div class="row"><h3>${esc(c.title)}</h3>${c.id === 'cafe' ? App.tag('New', 'green') : ''}</div>
-      <div>${App.tag(c.type)} ${c.sensitive ? App.tag('Sensitive · approval later', 'orange') : ''}</div>
+      <div>${App.tag(c.type)} ${c.sensitive ? App.tag('Sensitive · approval later', 'orange') : ''} ${c.note ? App.tag(c.note, 'pink') : ''}</div>
       <p class="muted small">${esc(c.company)} · ${esc(c.size)} · ${esc(c.weeks)} weeks</p>
       <p class="small board-scope">${esc(c.scope)}</p>
       <div class="board-pay"><span class="big">${App.euro(c.pay)}</span> <span class="green-text">${App.hourly(c.pay, c.hours)} €/h</span></div>

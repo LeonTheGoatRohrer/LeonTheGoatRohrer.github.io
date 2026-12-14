@@ -3,7 +3,8 @@
 .board-split { grid-template-columns: minmax(0, 1fr) 330px; }
 .board-top { margin-bottom: 12px; }
 .board-note { margin-bottom: 12px; }
-.board-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.board-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.board-split .board-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .board-card { display: flex; flex-direction: column; gap: 6px; }
 .board-card h3 { margin: 0; }
 .board-card .btn.block { margin-top: auto; }
