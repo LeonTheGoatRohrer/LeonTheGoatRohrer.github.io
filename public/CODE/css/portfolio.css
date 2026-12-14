@@ -3,8 +3,6 @@
 .portfolio-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 .portfolio-cert svg { display: block; width: 100%; height: auto; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
 .portfolio-cert text, .portfolio-sheet text { font-family: "Segoe UI", Arial, sans-serif; }
-.portfolio-cert .portfolio-serif, .portfolio-sheet .portfolio-serif { font-family: Georgia, "Times New Roman", serif; }
-.portfolio-cert .portfolio-script, .portfolio-sheet .portfolio-script { font-family: "Segoe Script", "Brush Script MT", cursive; }
 .portfolio-skills { display: flex; flex-wrap: wrap; gap: 6px; }
 .portfolio-stats { display: flex; gap: 22px; margin-bottom: 10px; }
 .portfolio-stats b { display: block; font-size: 24px; }

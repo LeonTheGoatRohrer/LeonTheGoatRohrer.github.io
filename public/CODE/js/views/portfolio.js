@@ -1,65 +1,45 @@
 // Aylin's portfolio: a certificate (one SVG for screen and PDF), reference, skills, earnings.
 (function () {
-  const NAVY = '#1c2946', GOLD = '#a9842f', INK = '#3d4250';
+  const DARK = '#14151a', GREY = '#6b6e76', LINE = '#e4e3de', GREEN = '#35df7b';
 
-  // Scalloped outline of the seal.
-  const rosette = (cx, cy, outer, inner, points) => Array.from({ length: points * 2 }, (_, i) => {
-    const a = Math.PI * i / points, rad = i % 2 ? inner : outer;
-    return `${(cx + rad * Math.cos(a)).toFixed(2)},${(cy + rad * Math.sin(a)).toFixed(2)}`;
-  }).join(' ');
-
-  function certificate(r, paid, issued, uid) {
+  // Clean online-course style: white space, one accent, and the facts that matter (who, what, how long).
+  function certificate(r, paid, issued, period) {
     const e = App.esc;
     const text = (x, y, size, content, attrs) => `<text x="${x}" y="${y}" font-size="${size}" ${attrs || ''}>${content}</text>`;
-    // Long user input is squeezed to the line width instead of running over the frame.
+    // Long user input is squeezed to the line width instead of running off the page.
     const fit = (value, max, width) => String(value).length > max ? `textLength="${width}" lengthAdjust="spacingAndGlyphs"` : '';
-    const corner = (x, y, sx, sy) => `<g transform="translate(${x} ${y}) scale(${sx} ${sy})" fill="none" stroke="${GOLD}">
-      <path d="M0 22 V0 H22" stroke-width="1.6"/><path d="M3.5 17 V3.5 H17" stroke-width="0.5"/>
-      <path d="M0 12 A12 12 0 0 0 12 0" stroke-width="0.6"/><circle cx="7" cy="7" r="1.4" fill="${GOLD}" stroke="none"/></g>`;
-    const signature = (x, script, name, role) => `
-      ${paid ? text(x, 173, 7, script, `class="portfolio-script" fill="${NAVY}"`) : ''}
-      <line x1="${x - 33}" y1="176" x2="${x + 33}" y2="176" stroke="${NAVY}" stroke-width="0.4"/>
-      ${text(x, 181.5, 3.8, name, `font-weight="700" fill="${NAVY}"`)}
-      ${text(x, 186.5, 3.2, role, `fill="${INK}"`)}`;
-    const seal = `
-      <path d="M140 180 L134 196 L141 193 L145 197.5 L150 182 Z" fill="${NAVY}"/>
-      <path d="M157 180 L163 196 L156 193 L152 197.5 L147 182 Z" fill="${NAVY}"/>
-      <polygon points="${rosette(148.5, 171, 17, 15.4, 30)}" fill="url(#portfolio-gold-${uid})"/>
-      <circle cx="148.5" cy="171" r="13.6" fill="none" stroke="#fff7df" stroke-width="0.6"/>
-      <path id="portfolio-ring-${uid}" d="M148.5 160 a11 11 0 1 1 -0.01 0" fill="none"/>
-      <text font-size="2.5" font-weight="700" fill="${NAVY}" text-anchor="start"><textPath href="#portfolio-ring-${uid}" textLength="68" lengthAdjust="spacing">PEER REVIEWED • PAID PROJECT • </textPath></text>
-      <circle cx="148.5" cy="171" r="7.6" fill="${NAVY}"/>
-      ${text(148.5, 172.8, 5, 'CPP', 'font-weight="700" fill="#f6e7b4"')}`;
+    const label = (x, y, content) => text(x, y, 3.1, content, `fill="${GREY}" font-weight="600" letter-spacing="0.7"`);
+    const fact = (x, name, value) => label(x, 138, name) + text(x, 147, 6, value, `fill="${DARK}" font-weight="600"`);
+    const signer = (x, name, role) => `<line x1="${x}" y1="180" x2="${x + 62}" y2="180" stroke="${DARK}" stroke-width="0.35"/>
+      ${text(x, 186, 4, name, `fill="${DARK}" font-weight="600"`)}${text(x, 191, 3.2, role, `fill="${GREY}"`)}`;
+    // Small dot grid, taken from the company buildings on the slides.
+    const dots = Array.from({ length: 36 }, (_, i) =>
+      `<rect x="${238 + (i % 6) * 7}" y="${48 + Math.floor(i / 6) * 7}" width="3" height="3" fill="${GREEN}" opacity="${0.25 + ((i % 6) + Math.floor(i / 6)) * 0.075}"/>`).join('');
 
     return `<svg viewBox="0 0 297 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificate for Aylin">
-      <defs><linearGradient id="portfolio-gold-${uid}" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#f3dc92"/><stop offset="0.5" stop-color="#c9a246"/><stop offset="1" stop-color="#eed582"/>
-      </linearGradient></defs>
-      <rect width="297" height="210" fill="#fdfaf1"/>
-      <rect x="6" y="6" width="285" height="198" fill="none" stroke="${NAVY}" stroke-width="3"/>
-      <rect x="10" y="10" width="277" height="190" fill="none" stroke="${GOLD}" stroke-width="0.9"/>
-      <rect x="11.8" y="11.8" width="273.4" height="186.4" fill="none" stroke="${GOLD}" stroke-width="0.3"/>
-      ${corner(15, 15, 1, 1)}${corner(282, 15, -1, 1)}${corner(15, 195, 1, -1)}${corner(282, 195, -1, -1)}
-      <g text-anchor="middle">
-        <rect x="103" y="22" width="15" height="7.5" fill="#35df7b"/>
-        ${text(110.5, 27.4, 4.4, 'CPP', 'font-weight="700" fill="#000"')}
-        ${text(159, 27.4, 4.2, 'CODE PROJECT PORTAL', `font-weight="700" letter-spacing="0.9" fill="${NAVY}"`)}
-        ${text(148.5, 53, 19, 'CERTIFICATE', `class="portfolio-serif" letter-spacing="4.5" fill="${NAVY}"`)}
-        <path d="M50 62.5 H91 M206 62.5 H247" stroke="${GOLD}" stroke-width="0.5"/>
-        ${text(148.5, 64.3, 4.8, 'OF PAID PROJECT WORK', `class="portfolio-serif" letter-spacing="1.6" fill="${GOLD}"`)}
-        ${text(148.5, 78, 4.6, 'This certificate is proudly presented to', `class="portfolio-serif" font-style="italic" fill="${INK}"`)}
-        ${text(148.5, 99, 20, 'Aylin', `class="portfolio-serif" font-style="italic" fill="${NAVY}"`)}
-        <line x1="88" y1="105" x2="209" y2="105" stroke="${GOLD}" stroke-width="0.7"/>
-        ${text(148.5, 114, 4.3, 'for successfully designing, building and testing', `class="portfolio-serif" fill="${INK}"`)}
-        ${text(148.5, 126, 9, e(r.title), `class="portfolio-serif" font-weight="700" fill="${NAVY}" ${fit(r.title, 34, 190)}`)}
-        ${text(148.5, 134, 4.3, `commissioned and tested by ${e(r.company)}`, `class="portfolio-serif" fill="${INK}" ${fit(r.company, 50, 200)}`)}
-        ${text(148.5, 143, 3.8, `Role: Developer  •  ${e(r.weeks)} weeks  •  ${e(r.hours)} hours  •  2 peer reviews`, `font-weight="700" fill="${NAVY}"`)}
-        ${text(148.5, 149, 3.3, 'Prototyping · User testing · Working with feedback · Client communication', `fill="${INK}"`)}
-        ${paid ? signature(64, e(r.contact), e(r.contact), e(r.company)) + signature(233, 'Sara', 'Sara, mentor', 'CPP team') + seal : ''}
-        ${text(paid ? 64 : 148.5, 193, 2.7, `No. CPP-2026-0001  •  Issued ${issued}`, 'fill="#6d7079"')}
-        ${text(paid ? 233 : 148.5, paid ? 193 : 188, 2.7, 'Example from a prototype, names are fictional', 'fill="#6d7079"')}
-        ${paid ? '' : '<text x="148.5" y="125" font-size="34" font-weight="700" letter-spacing="3" fill="#e8692c" opacity="0.22" transform="rotate(-24 148.5 112)">IN PROGRESS</text>'}
-      </g>
+      <rect width="297" height="210" fill="#ffffff"/>
+      <rect x="8" y="8" width="281" height="194" fill="none" stroke="${LINE}" stroke-width="0.6"/>
+      <rect x="22" y="21" width="15" height="8" fill="${GREEN}"/>
+      ${text(29.5, 26.7, 4.4, 'CPP', 'font-weight="700" fill="#000" text-anchor="middle"')}
+      ${text(41, 26.8, 4.6, 'CODE Project Portal', `font-weight="700" fill="${DARK}"`)}
+      ${text(275, 26.5, 3.2, 'Certificate ID  CPP-2026-0001', `fill="${GREY}" text-anchor="end"`)}
+      ${dots}
+      ${label(22, 52, 'CERTIFICATE OF PROJECT COMPLETION')}
+      ${text(22, 75, 22, 'Aylin', `fill="${DARK}" font-weight="600"`)}
+      ${text(22, 89, 5, 'has successfully completed the paid project', `fill="${GREY}"`)}
+      ${text(22, 105, 13, e(r.title), `fill="${DARK}" font-weight="700" ${fit(r.title, 28, 200)}`)}
+      ${text(22, 116, 5, `for ${e(r.company)}`, `fill="${GREY}" ${fit(r.company, 60, 200)}`)}
+      <line x1="22" y1="126" x2="275" y2="126" stroke="${LINE}" stroke-width="0.6"/>
+      ${fact(22, 'PROJECT PERIOD', period)}
+      ${fact(116, 'DURATION', `${e(r.weeks)} weeks`)}
+      ${fact(169, 'TIME WORKED', `${e(r.hours)} hours`)}
+      ${fact(226, 'ROLE', 'Developer')}
+      ${label(22, 159, 'SKILLS')}
+      ${text(22, 166, 4, 'Prototyping  ·  User testing  ·  Working with feedback  ·  Client communication', `fill="${DARK}"`)}
+      ${paid ? signer(22, e(r.contact), `${e(r.company)}, client`) + signer(100, 'Sara', 'Mentor, CPP') : ''}
+      ${text(275, 186, 3.4, paid ? `Issued ${issued}` : 'Not issued yet', `fill="${DARK}" text-anchor="end"`)}
+      ${text(275, 191, 3, 'Example from a prototype, names and data are fictional', `fill="${GREY}" text-anchor="end"`)}
+      ${paid ? '' : '<text x="148.5" y="125" font-size="34" font-weight="700" letter-spacing="3" fill="#e8692c" opacity="0.2" text-anchor="middle" transform="rotate(-24 148.5 112)">IN PROGRESS</text>'}
     </svg>`;
   }
 
@@ -68,7 +48,11 @@
     const paid = stage >= S.PAID, licensed = stage >= S.LICENSED;
     const share = licensed ? m.license * m.split.aylin / 100 : 0;
     const users = licensed ? 2 : paid ? 1 : 0;
-    const issued = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    const today = new Date(), start = new Date(today.getTime() - (Number(r.weeks) || 0) * 7 * 864e5);
+    const day = (d, opts) => d.toLocaleDateString('en-GB', opts);
+    const issued = day(today, { day: 'numeric', month: 'long', year: 'numeric' });
+    // Example period: the project ran for the agreed number of weeks up to today.
+    const period = `${day(start, { day: 'numeric', month: 'short' })} – ${day(today, { day: 'numeric', month: 'short', year: 'numeric' })}`;
 
     const side = App.win(`
       <h3>Reference</h3>
@@ -88,7 +72,7 @@
 
     root.innerHTML = App.head("Aylin's portfolio", 'Paid work, a reference and a certificate for the CV.') +
       `<div class="portfolio-layout">
-        <div class="portfolio-cert">${certificate(r, paid, issued, 'screen')}</div>
+        <div class="portfolio-cert">${certificate(r, paid, issued, period)}</div>
         <div>${side}
           <div class="row portfolio-actions">
             <button class="btn" id="portfolio-print"${paid ? '' : ' disabled'}>Save certificate as PDF</button>
@@ -96,7 +80,7 @@
           </div>
         </div>
       </div>
-      ${paid ? `<div class="portfolio-sheet">${certificate(r, true, issued, 'print')}</div>` : ''}`;
+      ${paid ? `<div class="portfolio-sheet">${certificate(r, true, issued, period)}</div>` : ''}`;
     root.querySelector('#portfolio-print').onclick = () => window.print();
   };
 })();
