@@ -1,0 +1,6 @@
+.university-gap { margin-top: 12px; margin-bottom: 8px; }
+.university-space { margin-top: 14px; border: 1px solid var(--green); padding: 12px; }
+.university-space ul { list-style: none; margin-bottom: 10px; }
+.university-actions { display: flex; gap: 6px; }
+.university-actions .btn, .university-state { padding: 5px 14px; }
+.university-foot { margin-top: 18px; }

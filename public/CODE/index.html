@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPP · CODE Project Portal</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/overview.css">
+  <link rel="stylesheet" href="css/company.css">
+  <link rel="stylesheet" href="css/board.css">
+  <link rel="stylesheet" href="css/university.css">
+  <link rel="stylesheet" href="css/workspace.css">
+  <link rel="stylesheet" href="css/pilot.css">
+  <link rel="stylesheet" href="css/license.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+  <header class="top">
+    <button class="brand" data-go="overview"><span class="badge">CPP</span> CODE Project Portal</button>
+    <nav id="nav"></nav>
+    <button id="private" class="navlink" data-go="university">Private projects</button>
+    <button id="reset" class="navlink">Reset demo</button>
+  </header>
+  <main id="app"></main>
+  <footer>Prototype · names and amounts are examples · matching, agreements and payments are handled manually at first</footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/views/overview.js"></script>
+  <script src="js/views/company.js"></script>
+  <script src="js/views/board.js"></script>
+  <script src="js/views/university.js"></script>
+  <script src="js/views/workspace.js"></script>
+  <script src="js/views/pilot.js"></script>
+  <script src="js/views/license.js"></script>
+  <script src="js/views/portfolio.js"></script>
+  <script>App.start();</script>
+</body>
+</html>

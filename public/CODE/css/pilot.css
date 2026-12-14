@@ -1,0 +1,9 @@
+.view-pilot { max-width: 980px !important; }
+.pilot-head .head { margin-bottom: 14px; }
+.pilot-head .head h1 { font-size: 30px; }
+.pilot-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
+.pilot-clause { border-top: 1px solid var(--line); padding: 8px 0; }
+.pilot-clause span { color: var(--muted); font-size: 12px; }
+.pilot-sign { margin: 8px 0 12px; justify-content: flex-start; }
+.pilot-sign #pilot-confirm { margin-left: auto; }
+.pilot-sign .btn.ok:disabled { opacity: 1; cursor: default; }

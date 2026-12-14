@@ -1,0 +1,20 @@
+.portfolio-cert { background: var(--win); border: 1px solid #555; }
+.portfolio-brand { display: flex; align-items: center; gap: 12px; padding: 10px 22px; border-bottom: 1px solid #555; }
+.portfolio-badge { background: var(--green); color: #000; font-weight: 700; padding: 3px 9px; }
+.portfolio-body { padding: 24px 30px 30px; }
+.portfolio-title { font-family: var(--sans); font-size: 38px; font-weight: 700; line-height: 1.15; margin: 8px 0; }
+.portfolio-for { color: var(--soft); }
+.portfolio-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.portfolio-facts span { display: block; }
+.portfolio-skills { display: flex; flex-wrap: wrap; gap: 6px; }
+.portfolio-stats { display: flex; gap: 30px; margin-bottom: 10px; }
+.portfolio-stats b { display: block; font-size: 26px; }
+.portfolio-actions { justify-content: flex-start; margin-top: 18px; }
+
+@media print {
+  .view-portfolio, .view-portfolio * { color: #000 !important; background: #fff !important; border-color: #999 !important; }
+  body:has(.view-portfolio) { background: #fff; }
+  body:has(.view-portfolio) .top, body:has(.view-portfolio) footer { display: none; }
+  .view-portfolio .btn, .view-portfolio .win-bar { display: none; }
+  .view-portfolio .grid2 { grid-template-columns: 1fr; }
+}

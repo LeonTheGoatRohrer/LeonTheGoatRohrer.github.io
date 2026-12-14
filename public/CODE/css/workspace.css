@@ -1,0 +1,13 @@
+.workspace-head .head { margin-bottom: 14px; }
+.workspace-head .head h1 { font-size: 30px; }
+.workspace-cols { display: grid; grid-template-columns: 2fr 3fr; gap: 18px; align-items: start; }
+.workspace-facts { display: flex; gap: 22px; margin: 8px 0; }
+.workspace-facts b { display: block; font-size: 20px; }
+.workspace-facts span { color: var(--muted); font-size: 12px; }
+.workspace-lesson { display: flex; gap: 8px; font-size: 13.5px; margin: 5px 0; cursor: pointer; }
+.workspace-lesson input { accent-color: var(--purple); }
+.workspace-progress { display: flex; gap: 20px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 12px; }
+.workspace-progress .done { color: var(--green); }
+.workspace-gap { margin-top: 10px; }
+.workspace-cols .note + .btn.block { margin-top: 10px; }
+.workspace-gap + .note, .view-workspace .grid2 + .note { margin-top: 12px; }

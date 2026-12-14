@@ -1,0 +1,12 @@
+.view-board .head { margin-bottom: 14px; }
+.board-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: start; }
+.board-split { grid-template-columns: minmax(0, 1fr) 330px; }
+.board-top { margin-bottom: 12px; }
+.board-note { margin-bottom: 12px; }
+.board-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.board-card { display: flex; flex-direction: column; gap: 6px; }
+.board-card h3 { margin: 0; }
+.board-card .btn.block { margin-top: auto; }
+.board-cafe { border-color: var(--green); }
+.board-scope { color: var(--soft); flex: 1; }
+.board-quote { margin-top: 10px; overflow-wrap: anywhere; }

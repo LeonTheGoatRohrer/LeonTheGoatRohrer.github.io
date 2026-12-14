@@ -1,0 +1,16 @@
+#app.view-company { padding-top: 16px; }
+.company-cols { display: grid; grid-template-columns: 460px minmax(0, 420px); gap: 40px; justify-content: center; align-items: start; }
+.company-form .win-body { padding: 14px 18px; }
+.company-form .label { margin: 7px 0 3px; }
+.company-form .label:first-child { margin-top: 0; }
+.company-form .field { padding: 5px 10px; }
+.company-form .seg button { padding: 5px 10px; }
+.company-desc { display: block; margin-top: 4px; min-height: 54px; }
+.company-two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
+.company-rate { margin-top: 8px; padding: 5px 10px; }
+.company-check { display: flex; gap: 8px; align-items: center; margin-top: 8px; color: var(--soft); }
+.company-form .btn.block { margin-top: 10px; }
+.company-preview h3 { font-size: 20px; overflow-wrap: anywhere; }
+.company-meta { margin: 8px 0; }
+.company-scope { overflow-wrap: anywhere; }
+.company-hint { margin-top: 10px; }
