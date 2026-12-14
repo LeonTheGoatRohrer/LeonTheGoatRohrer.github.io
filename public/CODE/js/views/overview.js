@@ -8,13 +8,13 @@
       <div class="overview-item"><b>${App.esc(r.title)}</b>${App.tag(r.type)}
         <span class="muted small">${App.euro(r.budget)} · ${App.esc(r.hours)} h · ${App.esc(r.weeks)} weeks</span></div>
       <div class="overview-item"><b>New market concept</b>${App.tag('Concept')}<span class="muted small">540 € · 30 h · 4 weeks</span></div>
-      <div class="overview-fake">Apply with a short proposal</div>`;
+      <div class="overview-fake" data-step="board">Apply with a short proposal</div>`;
     const company = `
       <label class="label">Company size</label><div class="field">${App.esc(r.size)}</div>
       <label class="label">Project description</label><div class="field">${App.esc(r.title)}</div>
       <label class="label">Project type</label>
       <div class="seg">${['Analysis', 'Concept', 'Prototype'].map(x => `<button class="${r.type === x ? 'on' : ''}" data-go="company">${x}</button>`).join('')}</div>
-      <div class="overview-fake">Upload project</div>`;
+      <div class="overview-fake" data-go="company">Upload project</div>`;
     const license = `
       <b>${App.esc(r.title)}</b>
       <div class="muted small">Reviewed · no private data · maintenance terms</div>
@@ -22,7 +22,7 @@
       <div class="overview-line"><span>Aylin</span><span>${m.split.aylin} %</span></div>
       <div class="overview-line"><span>Jonas (contribution)</span><span>${m.split.jonas} %</span></div>
       <div class="overview-line"><span>CPP</span><span>${m.split.portal} %</span></div>
-      <div class="overview-fake">License this tool</div>`;
+      <div class="overview-fake" data-step="license">License this tool</div>`;
 
     const risk = (title, text) => `<div class="card"><h3 class="pink-text">${title}</h3><p class="small">${text}</p></div>`;
     const goal = (n, text) => `<div class="card"><div class="big green-text">${n}</div><p class="small">${text}</p></div>`;

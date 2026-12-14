@@ -17,3 +17,4 @@
 .overview-arc i { position: absolute; left: calc(50% - 8px); top: 18px; width: 16px; height: 16px; border-radius: 50%; background: var(--green); }
 .overview-aylin { margin-bottom: 22px; }
 .overview-goal { margin-top: 22px; }
+.overview-fake { cursor: pointer; }
